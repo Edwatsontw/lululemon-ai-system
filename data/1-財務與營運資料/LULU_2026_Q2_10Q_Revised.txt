@@ -1,0 +1,216 @@
+LULULEMON ATHLETICA INC. | 2026 Q2 FORM 10-Q
+【基本資料】
+原始文件：lulu-20260802 Q2(1).pdf（62頁）
+會計期間：2026/05/04–2026/08/02；亦包含2026上半年累計資料。
+資料性質：SEC季度正式申報文件，未經審計。
+原始網址：https://www.sec.gov/Archives/edgar/data/1397187/000139718726000127/lulu-20260802.htm
+用途：跨市場成長資源配置決策之文字證據庫。
+頁碼使用PDF實際頁序。英文為原文摘錄，清理空白；中文為翻譯摘要。純數據表格另由CSV負責。
+
+
+【01 企業整體經營現況｜段落 01】
+來源：PDF P.26
+資料性質：已發生／管理層計畫
+英文原文：
+Net revenue in the Americas decreased 8%, and comparable sales in the Americas decreased 12%. We experienced reduced traffic and lower conversion rates, as well as a decrease in average order value in the Americas. We have initiated an action plan to drive net revenue growth in the Americas, structured around three strategic pillars: product creation, product activation, and enterprise enablement. This includes a plan to increase the reliance of full price selling to drive sustainable revenue growth. Net revenue in China Mainland and Rest of World increased 4% and 5%, respectively, or decreased 2% and increased 6% on a constant dollar basis, respectively. China Mainland and Rest of World comparable sales decreased by 2% and 4%, respectively. We experienced lower conversion in these markets which led to a decrease in comparable sales. We opened 15 net new stores in China Mainland and 10 net new stores in Rest of World since the second quarter of 2025. Across all markets, our business continues to be impacted by shifting consumer demand and brand sentiment and macroeconomic conditions, including trade policies, foreign currency fluctuations, and geopolitical instability. These factors have had varying effects across our markets and are expected to continue to impact our business throughout the remainder of 2026 and beyond.
+中文翻譯／摘要：
+美洲營收及可比銷售衰退，中國大陸及其他市場名目營收增加但可比銷售下降。各市場受需求、品牌情感、貿易、匯率及地緣政治影響；管理層預期影響將延續。
+
+
+【01 企業整體經營現況｜段落 02】
+來源：PDF P.27
+資料性質：已發生／管理層分析
+英文原文：
+The increase in gross margin was primarily due to a net increase in product margin of 430 basis points, comprised of: • an increase of 560 basis points related to IEEPA tariff refunds; • a net decrease of 150 basis points primarily from higher tariffs, as well as markdowns including credit card affiliate programs, partially offset by higher pricing and lower product costs; and • a favorable impact of foreign currency exchange rates of 20 basis points.
+中文翻譯／摘要：
+全球毛利率改善主要來自關稅退款560基點，較高關稅與折扣造成負面影響，部分由提高價格及降低商品成本抵銷，另有匯率正面影響。
+
+
+【02 美洲市場｜段落 03】
+來源：PDF P.29
+資料性質：已發生／管理層分析
+英文原文：
+The decrease in net revenue was primarily due to a decrease in comparable sales, which decreased 12%. The decrease in comparable sales was primarily a result of reduced traffic and lower conversion rates, as well as a decrease in average order value. The decrease in net revenue was partially offset by a $29.5 million increase from new or expanded company-operated stores and our other channels, including from sales to wholesale accounts and outlets. We have opened 16 net new company-operated stores in the Americas since the second quarter of 2025. The increase in gross margin was primarily due to higher product margin driven by an increase of 830 basis points related to IEEPA tariff refunds, partially offset by higher other tariffs. The increase in gross margin was partially offset by higher occupancy, depreciation, and distribution center costs as a percentage of net revenue. The decrease in selling, general and administrative expenses was primarily due to lower employee costs as well as lower variable costs.
+中文翻譯／摘要：
+美洲可比銷售下降12%，流量、轉換率及平均訂單金額均下降。新設或擴大門市及批發、暢貨等其他通路增加2950萬美元營收，較去年同期淨增16家直營店。毛利率改善主要來自關稅退款830基點，其他關稅與場所、折舊、配送成本抵銷部分效益。人員與變動成本下降使SG&A金額下降。
+
+
+【03 中國大陸市場｜段落 04】
+來源：PDF P.29
+資料性質：已發生／管理層分析
+英文原文：
+The increase in net revenue was primarily due to a $23.0 million increase in net revenue from new or expanded company- operated stores and our other channels. We have opened 15 net new company-operated stores in China Mainland since the second quarter of 2025. The increase in net revenue was partially offset by a decrease in comparable sales, which decreased 2%, or 8% on a constant dollar basis. The decrease in comparable sales was primarily a result of lower conversion rates, partially offset by higher traffic. The increase in gross margin was primarily due to higher product margin driven by a favorable impact of foreign currency exchange rates, partially offset by higher depreciation and occupancy costs as a percentage of net revenue.
+中文翻譯／摘要：
+新設或擴大門市及其他通路增加2300萬美元營收，較去年同期淨增15家直營店。可比銷售下降2%，固定匯率下降8%，主要由轉換率下降造成，較高流量部分抵銷。毛利率改善主要由有利匯率推動，折舊與場所成本上升部分抵銷。
+
+
+【03 中國大陸市場｜段落 05】
+來源：PDF P.30
+資料性質：已發生／管理層分析
+英文原文：
+The increase in selling, general and administrative expenses was primarily due to higher marketing expenses as well as higher employee costs.
+中文翻譯／摘要：
+中國大陸SG&A增加主要由行銷及員工成本增加造成。
+
+
+【03 中國大陸市場｜段落 06】
+來源：PDF P.34
+資料性質：上半年累計／管理層分析
+英文原文：
+The increase in net revenue was primarily due to a $68.2 million increase in net revenue from new or expanded company- operated stores and our other channels. We have opened 15 new company-operated stores in China Mainland since the second quarter of 2025. The increase in net revenue was also driven by an increase in comparable sales, which increased 8%, or 2% on a constant dollar basis. The increase in comparable sales was primarily a result of higher traffic, partially offset by lower conversion rates. The increase in gross margin was primarily due to higher product margin driven by a favorable impact of foreign currency exchange rates, as well as lower distribution center costs as a percentage of net revenue, partially offset by higher depreciation and occupancy costs as a percentage of net revenue. The increase in selling, general and administrative expenses was primarily due to higher employee costs as well as higher marketing expenses.
+中文翻譯／摘要：
+上半年新設或擴大門市及其他通路增加6820萬美元營收；可比銷售增加8%，固定匯率增加2%，主要來自流量增加，轉換率下降部分抵銷。毛利受惠匯率及配送成本占比下降，但折舊與場所成本增加；員工及行銷費用增加。
+
+
+【04 其他國際市場｜段落 07】
+來源：PDF P.30
+資料性質：已發生／管理層分析
+英文原文：
+The increase in net revenue was primarily due to a $30.2 million increase in net revenue from new or expanded company- operated stores and our other channels, including from outlets and an increased number of locations operated by third parties under license and supply arrangements. We have opened 10 net new company-operated stores in Rest of World since the second quarter of 2025. The increase in net revenue was partially offset by a decrease in comparable sales, which decreased 4%, or 3% on a constant dollar basis. The decrease in comparable sales was primarily a result of lower conversion rates as well as reduced store traffic, partially offset by higher e-commerce traffic and an increase in average order value. The decrease in gross margin was primarily due to higher occupancy, depreciation, and distribution center costs as a percentage of net revenue, as well as lower product margin. The increase in selling, general and administrative expenses was primarily due to higher employee costs.
+中文翻譯／摘要：
+其他全球市場營收增加主要源自新設或擴大門市、暢貨中心及第三方授權據點，較去年同期淨增10家直營店。可比銷售下降4%，固定匯率下降3%，轉換率及門市流量下降，電商流量與客單價增加部分抵銷。毛利率及員工成本承壓。
+
+
+【05 商品與創新｜段落 08】
+來源：PDF P.45
+資料性質：風險揭露
+英文原文：
+Our success depends on our ability to identify and originate product trends as well as to anticipate and react to changing consumer preferences on a timely basis and effectively. Our products are subject to changing consumer preferences that cannot be anticipated with certainty. If we are unable to introduce new products or technologies on a timely basis, or if our new offerings are not accepted by guests, competitors may introduce similar products more quickly, which could undermine our goal to be viewed as a leader in technical athletic apparel innovation. Our new products may not meet consumer needs and consumer preferences could shift rapidly to different types of athletic apparel or away from the types of products we make altogether, and our future success depends in part on our ability to anticipate and respond to these changes. Our failure to anticipate and respond effectively to changing consumer preferences could lead to, among other things, lower sales, lower margins, and excess inventory levels. We may not have or successfully leverage relevant data to effectively understand and react to consumer preferences and expectations. Even if we are successful in anticipating consumer preferences, our ability to adequately react to and address those preferences will in part depend upon our continued ability to develop and introduce innovative, high-quality products. Our failure to effectively introduce new products that are accepted by consumers could result in a decrease in net revenue and excess inventory levels, which could have a material adverse effect on our financial condition.
+中文翻譯／摘要：
+公司須辨識商品趨勢、預測並回應偏好變化；新品推出速度、技術、品質及資料運用不足可能使競爭者搶先，導致銷售、毛利下降與庫存過剩。
+
+
+【05 商品與創新｜段落 09】
+來源：PDF P.46
+資料性質：風險揭露
+英文原文：
+Inventory levels in excess of demand may result in inventory write-downs or write-offs and the sale of excess inventory at discounted prices, which would cause our gross margin to suffer and could impair the strength and exclusivity of our brand. Conversely, if we underestimate demand, our manufacturers may not be able to deliver products to meet our requirements, and this could result in damage to our reputation and guest relationships.
+中文翻譯／摘要：
+庫存過剩可能造成減記及折扣，損害毛利及品牌獨特性；低估需求可能造成缺貨及顧客關係受損。
+
+
+【06 品牌與行銷｜段落 10】
+來源：PDF P.44
+資料性質：風險揭露
+英文原文：
+The lululemon name is integral to our business and our expansion strategies. Maintaining, promoting, and positioning our brand will depend largely on the success of our marketing and merchandising efforts and our ability to provide a consistent, high- quality product, and guest experience. Our brand positioning, products, and marketing efforts may not be considered distinct, culturally relevant or appropriate, or desirable to guests, employees, and other stakeholders. Our brand and reputation could be adversely affected by negative publicity, if we fail to deliver innovative and high-quality products acceptable to our guests, or if we face or mishandle a marketing event or product recall, which could be amplified by social media. Our reputation could also be impacted by adverse publicity, whether or not valid, regarding allegations that we, or persons currently or previously associated with us, have violated laws or regulations, including but not limited to those related to safety, employment, discrimination, harassment, whistle-blowing, privacy, corporate citizenship, improper business practices, or cybersecurity. Certain activities on the part of stakeholders, including nongovernmental organizations and governmental institutions, could cause reputational damage, distract senior management, and disrupt our business. Additionally, while we devote considerable effort and resources to protecting our intellectual property, if these efforts are not successful the value of our brand may be harmed. Any harm to our brand and reputation could have a material adverse effect on our financial condition.
+中文翻譯／摘要：
+品牌與擴張高度相關，依賴行銷、商品及一致的高品質體驗；定位、商品及行銷可能不具差異化或文化適切性，負面聲量及活動處理不當可能傷害聲譽。
+
+
+【06 品牌與行銷｜段落 11】
+來源：PDF P.28
+資料性質：已發生／管理層分析
+英文原文：
+The increase in selling, general and administrative expenses was primarily due to: • a net increase in head office costs of $45.8 million, comprised of: – an increase in contractor, advisory, and professional services of $14.6 million, which includes costs associated with proxy contest matters of $13.4 million in the second quarter of 2026; – an increase in brand and community expenses of $14.1 million; – an increase in employee costs of $7.6 million primarily due to the reversal of stock-based compensation recorded in the second quarter of 2025 and higher wage rates. The increase was partially offset by lower bonus expense due to business performance; – an increase in technology costs, including cloud computing amortization, of $6.9 million; – an increase in depreciation of $6.4 million; and – a decrease in other head office costs of $3.8 million. • a net increase in costs related to our operating channels of $7.7 million, comprised of: – an increase in employee costs of $5.1 million; – an increase in technology costs of $1.7 million; – an increase in digital marketing expenses of $0.9 million; – an increase in other operating costs of $4.2 million; and – a decrease in variable costs of $4.2 million primarily due to lower packaging costs and credit card fees. • a decrease in net foreign currency exchange and derivative revaluation gains of $1.2 million. Selling, general and administrative expenses as a percentage of net revenue increased 400 basis points primarily due to an increase in head office costs of 260 basis points and an increase in costs related to our operating channels of 130 basis points. Segment Results On a segment basis, we determine income from operations without taking into account corporate expenses. Corporate expenses include the cost of centrally managed support functions including product design, raw material development, product innovation, sourcing, supply chain, and global merchandising which are included in other cost of sales. Administrative corporate expenses include technology, brand and marketing, finance, human resources, legal, and other head office costs.
+中文翻譯／摘要：
+總部支出增加，包括品牌與社群、顧問及專業服務（含委託書爭議）、員工、科技及折舊。通路支出亦增加，包括員工、科技及數位行銷。這是全球費用變化，不是區域預算。
+
+
+【07 門市與通路｜段落 12】
+來源：PDF P.47
+資料性質：風險／策略方向
+英文原文：
+We operate an omni-channel retail model and aim to efficiently and effectively serve our guests in the ways most convenient to them. We operate a combination of physical retail locations and e-commerce services via our websites, other region-specific websites, third-party online marketplaces, and mobile apps. The rapid rise of artificial intelligence ("AI")‑enabled shopping tools may reduce our control over consumer decision‑making and brand loyalty, as third‑party AI platforms increasingly influence product discovery and purchases on behalf of customers. Our physical retail locations remain a key part of our growth strategy and we view them as a valuable tool in helping us build our brand and product line as well as enabling our omni-channel capabilities. We plan to continue to expand square footage and open new company-operated stores to support our growth objectives. The diversion of sales from our company-operated stores could adversely impact our return on investment and could lead to impairment charges and store closures, including incurring lease exit costs. We could have difficulty in recreating the in- store experience through direct channels. Our failure to successfully integrate our digital and physical channels and respond to these risks might adversely impact our business and results of operations, as well as damage our reputation and brand. In addition, our channels have different operating margins and shifts to diversified distribution channels could negatively impact our overall operating margins and results of operations.
+中文翻譯／摘要：
+實體與電商整合為全通路模式；第三方AI購物工具可能降低品牌對消費決策的掌握。實體店仍是成長策略的一環，但通路移轉可能降低投資回報、導致減損或閉店；各通路利潤率不同。
+
+
+【07 門市與通路｜段落 13】
+來源：PDF P.35–37
+資料性質：指標定義（跨頁摘錄）
+英文原文：
+We use comparable sales to evaluate the performance of our company-operated store and e-commerce businesses from an omni-channel perspective. It allows us to monitor the performance of our business without the impact of recently opened or expanded stores. We believe investors would similarly find these metrics useful in assessing the performance of our business. The comparable sales measures we report may not be equivalent to similarly titled measures reported by other companies. Comparable sales includes comparable company-operated store and all e-commerce net revenue. E-commerce net revenue includes buy online pick up in store, back-back room, and ship from store net revenue in addition to our websites, other region- specific websites, third-party online marketplaces, and mobile apps. Our back-back room capability allows our store educators to access inventory located at our other locations and have product shipped directly to a guest's address or a store. Comparable company-operated stores have been open, or open after being significantly expanded, for at least 12 full fiscal months. Net revenue from a company-operated store is included in comparable sales beginning with the month for which the store has a full fiscal month of sales in the prior year. Comparable sales excludes sales from new stores that have not been open for at least 12 full fiscal months, from stores which have not been in their significantly expanded space for at least 12 full fiscal months, from stores which have been temporarily relocated for renovations or temporarily closed, and sales from company-operated stores that have closed. Comparable sales also excludes sales from our selling channels other than company-operated stores and e-commerce.
+中文翻譯／摘要：
+可比銷售衡量符合資格的既有直營門市與所有電商營收，排除近期新開或大幅擴張門市的影響；直營門市須滿12個完整會計月（重大擴建後亦同），從上年同期具有完整會計月銷售的月份起納入。暫時遷移翻修、暫停營業、已關閉的門市，以及直營門市與電商以外通路的銷售均排除。
+
+
+【08 財務與投資｜段落 14】
+來源：PDF P.18
+資料性質：制度／揭露限制
+英文原文：
+The Company reports three segments: Americas, China Mainland, and Rest of World, which is comprised of its non- significant operating segments APAC and EMEA reported on a combined basis. The Company's segments are based on the financial information the Chief Operating Decision Maker ("CODM") uses to evaluate performance and allocate resources. During 2025, the Company's then-chief executive officer ("CEO"), served as CODM. Effective January 31, 2026, the former CEO stepped down, and the Company's chief financial officer and its president and chief commercial officer were appointed as interim co-CEOs and together perform the CODM function during the interim period. On April 21, 2026, the Company entered into an employment agreement to appoint a new CEO effective September 8, 2026. The CODM approves the annual budget on a segment level, and regularly assesses the performance of the Company's segments using key financial metrics, including net revenue and segmented income from operations. The Company does not report capital expenditures and assets by segment as that information is not reviewed by the CODM.
+中文翻譯／摘要：
+公司以美洲、中國大陸、其他全球市場三部門申報。主要營運決策者按部門核准年度預算，以營收及部門營業利益評估績效，但不按部門揭露資本支出及資產。代理共同執行長負責過渡期決策，新任CEO預定9月8日生效。
+
+
+【08 財務與投資｜段落 15】
+來源：PDF P.38
+資料性質：上半年累計／管理層分析
+英文原文：
+The decrease in cash used in investing activities was primarily due to decreased capital expenditures, partially offset by the settlement of net investment hedges. The decrease in capital expenditures was primarily due to decreased investment in supply chain infrastructure and e-commerce related technology system capital expenditures, partially offset by an increase in capital expenditures for opening, remodeling, and relocating company-operated stores, primarily in the Americas and EMEA.
+中文翻譯／摘要：
+資本支出下降主要來自供應鏈基礎設施與電商科技投資減少，部分被直營門市開設、改裝及遷移支出增加抵銷，主要位於美洲及EMEA。
+
+
+【08 財務與投資｜段落 16】
+來源：PDF P.38
+資料性質：上半年累計／管理層分析
+英文原文：
+Net income decreased $161.2 million. The increase in cash provided by operating activities was primarily due to an increase in cash flows from changes in operating assets and liabilities of $464.7 million, driven by changes in inventories and the timing of income tax payments, as well as changes in accrued liabilities and accounts receivable, partially offset by the timing of accounts payable and changes in other current assets. The increase in cash provided by operating activities was also a result of increased depreciation and stock-based compensation expense.
+中文翻譯／摘要：
+上半年淨利下降，但營業現金流改善主要來自營運資產負債變化，包括庫存及所得稅支付時間等，另有折舊與股票薪酬增加。
+
+
+【08 財務與投資｜段落 17】
+來源：PDF P.38
+資料性質：資金用途
+英文原文：
+Our primary sources of liquidity are our current balances of cash and cash equivalents, cash flows from operations, and capacity under our committed revolving credit facility, including to fund short-term working capital requirements. Our primary cash needs are capital expenditures for opening new stores and remodeling or relocating existing stores, investing in our distribution centers, investing in technology and making system enhancements, funding working capital requirements, and making other strategic capital investments. We may also use cash to repurchase shares of our common stock. Cash and cash equivalents in excess of our needs are held in interest-bearing accounts with financial institutions, as well as in money market funds and term deposits.
+中文翻譯／摘要：
+資金來源包括現金、營業現金流及承諾信貸；用途包括門市開設改裝遷移、配送中心、科技系統、營運資金、其他策略資本投資及股票回購。
+
+
+【08 財務與投資｜段落 18】
+來源：PDF P.13
+資料性質：融資條件
+英文原文：
+On October 15, 2025, the Company entered into an amended and restated unsecured revolving credit agreement, which provides for $600.0 million in commitments under an unsecured five-year revolving credit facility. The credit facility has a maturity date of October 15, 2030, subject to two one-year extensions at the request of the Company. Subject to the conditions stated in the credit agreement, the Company may request increases in aggregate commitments thereunder up to a total of $1.0 billion. The credit facility permits prepayment of borrowings and reductions or terminations of commitments from time to time without premium or penalty, subject to customary breakage costs. As of August 2, 2026, the Company had no borrowings outstanding under this credit facility other than $6.3 million in outstanding letters of credit and guarantee. Borrowings made under the credit facility bear interest at variable rates based on the Secured Overnight Financing Rate as administered by the Federal Reserve Bank of New York ("SOFR"), or an alternate base rate, plus applicable margin. The credit agreement contains customary financial, affirmative and negative covenants applicable to the Company and its subsidiaries, including limitations on indebtedness, liens, fundamental changes, dispositions of assets, changes in the nature of business, and restrictions on subsidiary dividends and distributions, as well as financial covenants based on leverage and fixed charge coverage ratios. The Company was in compliance with all such covenants as of August 2, 2026. Uncommitted Revolving Credit Facilities The Company has uncommitted revolving credit facilities, including an unsecured Chinese Yuan-denominated revolving credit facility totaling the equivalent of USD $44.4 million, which is reviewed annually and provides for short-term borrowing and the issuance of guarantees. As of August 2, 2026, there were no borrowings or guarantees outstanding, letters of credit totaling USD $13.7 million were issued, and the Company was in compliance with all applicable terms of the Chinese Yuan-denominated credit facility.
+中文翻譯／摘要：
+美洲承諾循環信貸6億美元，可依條件申請增加至10億美元；人民幣非承諾信貸相當於4440萬美元。信貸額度不是市場預算，且兩者承諾性質不同。
+
+
+【09 風險與挑戰｜段落 19】
+來源：PDF P.26
+資料性質：已發生／風險／期後事項
+英文原文：
+During 2025, the United States implemented a series of trade-related policies, including removing the de minimis exemption for low-value shipments imported into the United States, and implementing higher tariffs under different statutes, including under the IEEPA. These changes in tariffs, including the de minimis exemption removal, have had a significant adverse effect on our business and results of operations in 2025 and 2026. On February 20, 2026, the U.S. Supreme Court invalidated tariffs imposed under the IEEPA. The U.S. Administration has initiated new tariffs at different rates under alternative legislative powers. The U.S. Administration also confirmed that the IEEPA decision does not impact the removal of the de minimis exemption, and this was upheld by the U.S. Court of International Trade on August 13, 2026. We paid $230 million of tariffs under the IEEPA and have submitted refund claims for eligible IEEPA tariffs paid, including associated interest. During the second quarter of 2026, we received $134.5 million of IEEPA tariff refunds, which has been recognized in cost of goods sold, and $4.1 million of associated interest, which has been recognized in other income (expense), net. However, the ultimate additional amounts that we may be refunded, if any, remain uncertain, and as of August 2, 2026, we have not recognized an asset in relation to further IEEPA tariff refund claims. There remains significant uncertainty regarding the duration and scope of newly initiated tariffs and whether the United States will pursue additional trade actions or impose further tariffs, or currently enforced tariffs may be invalidated through legal challenges. Additionally, our U.S. operating entity was named as a defendant in purported consumer class actions relating to alleged tariff-related pricing actions and potential governmental tariff reimbursements. Because this is an evolving area, future developments may change our expectations materially. For additional information on related risks, please see “Risk Factors” in this report.
+中文翻譯／摘要：
+美國關稅與小額免稅取消持續影響營運。第二季實收IEEPA退款1.345億美元及利息410萬美元，分別認列為銷貨成本減少及其他淨收益增加；未認列進一步退款資產。新關稅與法律爭議仍有不確定性。8月13日法院事件屬期後資訊。
+
+
+【09 風險與挑戰｜段落 20】
+來源：PDF P.46
+資料性質：風險揭露
+英文原文：
+Our future growth depends in part on our expansion efforts outside of the Americas. We have limited experience with regulatory environments and market practices internationally, and we may not be able to penetrate or successfully operate in any new market. In connection with our expansion efforts, we have encountered, and may continue to encounter obstacles we did not face in the Americas, including cultural and linguistic differences, local customs and sensitivities, differences in regulatory environments, labor practices and market practices, difficulties in keeping abreast of market, business and technical developments, and international guests' tastes and preferences. We may also encounter difficulty expanding into new international markets because of limited brand recognition leading to delayed acceptance of our technical athletic apparel by guests in these new international markets. Our failure to develop our business in new international markets or disappointing growth outside of existing markets could harm our business and results of operations.
+中文翻譯／摘要：
+國際成長面臨文化語言、在地習慣與敏感性、法規、勞動及市場慣例、消費偏好和品牌認知等挑戰。此為一般國際市場風險，非中國大陸專屬事件。
+
+
+【09 風險與挑戰｜段落 21】
+來源：PDF P.44
+資料性質：風險揭露
+英文原文：
+The market for our products is highly competitive. Competition may result in pricing pressures, reduced profit margins or lost market share, or a failure to grow or maintain our market share, any of which could substantially harm our business and results of operations. We compete directly against global as well as regional and country-specific wholesalers and direct retailers of athletic apparel, including large, diversified apparel companies with substantial market share, and established companies expanding their production and marketing of technical athletic apparel, as well as against smaller retailers and those specifically focused on women's athletic apparel. We also face competition from wholesalers and direct retailers of traditional commodity athletic apparel, such as cotton T-shirts and sweatshirts. Many of our competitors are large apparel and sporting goods companies with strong worldwide brand recognition. Because of the fragmented nature of the industry, we also compete with other apparel sellers, including those specializing in yoga apparel and other activewear. Our competitors may be able to achieve and maintain brand awareness and market share more quickly and effectively than we can. We may fail to acknowledge or react appropriately to the entry or growth of a viable competitor or disruptive force, and could struggle to continue to innovate, differentiate, and sustain the value of our brand. Our brand presence and visibility in certain markets may encourage some guests to try or migrate to emerging competitors.
+中文翻譯／摘要：
+全球、區域與本土競爭者可能造成價格壓力、市占流失與利潤下降；未能因應新競爭者與創新差異化不足可能促使顧客轉向其他品牌。
+
+
+【10 未來策略與展望｜段落 22】
+來源：PDF P.38–40
+資料性質：管理層展望
+英文原文：
+We believe our cash and cash equivalent balances, cash generated from operations, and borrowings available to us under our committed revolving credit facility will be adequate to meet our liquidity needs and capital expenditure requirements for at least the next 12 months. Our ability to access borrowings under the credit facility depends on our ongoing compliance with the covenants in the credit agreement, and a failure to maintain such compliance could adversely affect our liquidity. Our cash from operations may be negatively impacted by a decrease in demand for our products as well as the other factors described in "Item 1A. Risk Factors". In addition, we may make discretionary capital improvements with respect to our stores, distribution facilities, headquarters, or systems, or we may repurchase shares under an approved stock repurchase program, which we would expect to fund through the use of cash, issuance of debt or equity securities or other external financing sources to the extent we were unable to fund such expenditures out of our cash and cash equivalents and cash generated from operations.
+中文翻譯／摘要：
+管理層預期現金、營業現金流與承諾信貸足以支應至少未來12個月流動性與資本支出需求，但受貸款契約及需求風險影響；可能另有酌情資本改善及回購。若現金及營業現金流不足以支付上述支出，公司預期可透過發行債務或權益證券或其他外部融資來源支應。
+
+
+【資料限制與注意事項】
+1. 第二季美洲營收-8%、可比銷售-12%；中國大陸營收+4%、固定匯率-2%，可比銷售-2%、固定匯率-8%（PDF P.26、37）。名目成長不代表排除匯率後仍成長。
+2. PDF P.29：美洲部門營業利益率36.8%、中國大陸37.2%，但美洲商品毛利包含退款影響830基點。全球毛利率60.5%含退款560基點，扣除該影響約54.9%（僅算術調整，非完整正常化獲利）。不可把退款當成持續性收益。
+3. 新增門市數量是自去年同期起的淨變化，不是單季展店數量。可比銷售定義及固定匯率口徑見PDF P.35–37。春節與雙十一可能落在不同會計季度（P.10、37）。
+4. 區域部門營業利益不是新增投資ROI。財報未公開區域資本支出與資產；全球資本支出及信貸均不可直接當成區域投資預算。
+5. 2026上半年現金流及資本支出是累計數據，不是第二季單季（P.8、38）。
+6. 中國大陸部門不同於財報地理表格的People's Republic of China合計口徑（P.12）。
+7. 本檔未加入外部資料或策略推薦；風險因素為公司揭露的可能性，不等同實際發生。未逐字轉錄整份財報。

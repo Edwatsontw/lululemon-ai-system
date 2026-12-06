@@ -1,0 +1,72 @@
+LULULEMON | BRAND ADVANTAGES
+文件名稱：品牌優勢
+分類：品牌與競爭優勢（沿用分類整理方式；未指定文件編號）
+用途：跨市場成長策略及資源配置決策系統
+格式：UTF-8；英文摘要及中文意譯，非逐字原文
+擷取日期：2026-12-05
+來源清單：
+S01：品牌優勢.pdf（2頁）
+發布日期：未確認
+附件列示來源網址：https://www.marieclaire.com.tw/fashion/feature/73493
+來源性質：附件整理文字；未查核連結原文。
+
+---
+資料段落 ID：LULU_BRAND_01
+分類：產品材質與舒適度
+來源：S01；第1頁；第1節
+資料性質：附件描述／作者觀點
+英文摘要（非原文）：
+The document attributes the appeal of Align yoga pants to soft, stretchy, moisture-wicking and opaque fabrics, mentioning Luon and Nulu. It links comfort to willingness to pay premium prices.
+中文翻譯／意譯：
+附件將 Align 瑜伽褲的吸引力歸因於柔軟、彈性、吸濕排汗及不透明等特性，並提及 Luon 與 Nulu 面料；作者認為舒適感支持高價接受度。
+資料限制：面料與系列對應、專利及性能未獨立核實；無支付意願調查。
+
+---
+資料段落 ID：LULU_BRAND_02
+分類：品牌社群與生活方式
+來源：S01；第1頁；第2節
+資料性質：附件描述／作者觀點
+英文摘要（非原文）：
+The document describes local ambassadors, yoga classes and running groups as mechanisms for building belonging and encouraging advocacy.
+中文翻譯／意譯：
+附件描述透過本地品牌大使、瑜伽課及跑團建立社群歸屬感，並促進自發推薦。
+資料限制：未提供活動規模、推薦率或因果證據。
+
+---
+資料段落 ID：LULU_BRAND_03
+分類：時尚與功能
+來源：S01；第1頁；第3節
+資料性質：附件描述／作者觀點
+英文摘要（非原文）：
+The document emphasizes versatile cuts, colors and designs for exercise and daily wear, alongside claimed durability testing.
+中文翻譯／意譯：
+附件強調剪裁、配色與設計兼顧運動及日常穿搭，並提及耐洗、防起球及不變形等功能測試。
+資料限制：未提供測試方法、結果或競品比較。
+
+---
+資料段落 ID：LULU_BRAND_04
+分類：國際擴張
+來源：S01；第1頁；第4節
+資料性質：附件描述／作者觀點及宣布計畫
+英文摘要（非原文）：
+The document states that six new markets were announced for 2026: Greece, Austria, Poland, Hungary, Romania and India. It describes strong demand in Asia-Pacific and Europe and competitive pressure in the US.
+中文翻譯／意譯：
+附件稱2026年宣布進入希臘、奧地利、波蘭、匈牙利、羅馬尼亞及印度六個新市場，並描述亞太與歐洲需求強勁、美國面臨競爭及消費謹慎。
+資料限制：宣布不等於已開業；單年紀錄與需求強度未核實，無區域成長率。
+
+---
+資料段落 ID：LULU_BRAND_05
+分類：創新與高端定位
+來源：S01；第1頁；第5節
+資料性質：附件描述／作者觀點
+英文摘要（非原文）：
+The document cites Align No Line, technical fabrics, seasonal promotions and member benefits as elements of premium positioning and customer engagement.
+中文翻譯／意譯：
+附件以無痕 Align No Line、技術面料、節慶促銷及會員福利說明創新、高端定位與顧客黏著策略。
+資料限制：未提供新品銷售、會員留存或促銷成效。
+
+【資料限制與系統使用注意事項】
+1. 僅依附件兩頁整理；第2頁列出來源網址，未重新查核網頁。
+2. 品牌優勢多為質性描述，不等於經驗證的競爭優勢或因果關係。
+3. CSV僅收錄明確量化指標：2026年宣布的新市場數量6；年份為期間而非獨立指標。
+4. 不將市場宣布視為已實現展店，也不自行推估營收、成長率或忠誠度。

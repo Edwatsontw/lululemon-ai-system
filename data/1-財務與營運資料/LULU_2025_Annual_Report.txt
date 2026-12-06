@@ -1,0 +1,232 @@
+LULULEMON | 2025 ANNUAL REPORT (FORM 10-K)
+文件編號：02
+原始檔案：2025-annual-report.pdf（225頁）
+會計年度：FY2025，2025-02-03 至 2026-02-01（52週）
+資料來源：使用者上傳的 lululemon athletica inc. Form 10-K；原始網址未於本次獨立驗證。
+用途：跨市場成長策略與資源配置決策系統
+格式：UTF-8；英文原文摘錄（整理空白換行）及中文意譯；來源標示PDF頁碼及印刷頁碼。非全本轉錄，不另製純數據表。
+時間限制：本文反映FY2025及報告當時展望，不得視為2026年12月最新現況。
+
+---
+資料段落 ID：LULU_FY2025_01
+分類：01. 整體經營現況
+來源：PDF 30；印刷頁 27
+資料性質：歷史事實／管理層觀點
+英文原文摘錄：
+In 2025, we delivered net revenue growth of 5%, with a 22% increase in our international regions offsetting a decrease of 1% in the Americas. Our international revenue growth was driven by a 29% increase in China Mainland, and a 16% increase in Rest of World. By product category, we saw a 5% increase in women's, 4% growth in men's, and an 8% increase in accessories and other categories. We expanded our retail presence by adding 44 net new company-operated stores, contributing to an 11% increase in square footage. Company-operated store net revenue increased 1% and e-commerce net revenue increased 8%.
+中文翻譯／意譯：
+2025年全球營收成長5%，國際市場成長22%抵銷美洲下降1%。中國大陸成長29%、其他市場16%。女裝、男裝及配件等分別成長5%、4%、8%。淨增44家直營店，面積增加11%；直營店營收增1%、電商增8%。
+
+---
+資料段落 ID：LULU_FY2025_02
+分類：02. 美洲市場：投資方向
+來源：PDF 6；印刷頁 3
+資料性質：當時規劃
+英文原文摘錄：
+Our operations in the Americas are core to our business and we aim to maintain and grow our net revenue in this market through ongoing product innovation by increasing new style penetration, as well as improving our localized assortment by store and by market. We continue to build brand awareness through a product activation strategy which is aligned with our new product innovation, including leveraging our ambassadors. We also plan to continue to invest in our digital and omni-channel capabilities, relocate, optimize, and renovate our existing locations to reflect our updated store design, as well as strategically expand in certain markets through new store openings.
+中文翻譯／意譯：
+美洲為核心市場。公司計畫提高新款商品滲透率、依門市及市場改善在地商品組合，藉由與商品創新一致的推廣及品牌大使提升知名度；持續投資數位與全通路、遷移、優化、翻新門市，並選擇性展店。
+
+---
+資料段落 ID：LULU_FY2025_03
+分類：02. 美洲市場：營運表現
+來源：PDF 35；印刷頁 32
+資料性質：歷史事實／管理層觀點
+英文原文摘錄：
+The decrease in net revenue was primarily due to a decrease in comparable sales, which decreased 3%. The decrease in comparable sales was primarily a result of lower conversion rates, reduced store traffic, and a decrease in average order value, partially offset by higher e-commerce traffic, which was partially driven by the impact of credit card affiliate programs. Net revenue during the 53rd week of 2024 was $118.0 million, which also contributed to the decrease in net revenue. The decrease in net revenue was partially offset by a $192.4 million increase from new or expanded company-operated stores and our other channels. We have opened 14 net new company-operated stores since 2024. The decrease in gross margin was primarily due to lower product margin driven by higher tariffs and increased markdowns, as well as higher occupancy costs as a percentage of net revenue. The increase in selling, general and administrative expenses was primarily due to higher marketing expenses and employee costs.
+中文翻譯／意譯：
+營收下降主要因可比銷售下降3%，源於轉換率、門市流量及平均訂單金額降低；電商流量增加（部分受信用卡合作計畫帶動）部分抵銷。2024額外一週營收1.18億美元亦影響比較；新設或擴大直營門市及其他通路增加1.924億美元營收，淨增14家直營店。毛利率下降由關稅、折扣增加及據點成本占比上升所致；管理銷售費用增加主要因行銷及員工成本。
+
+---
+資料段落 ID：LULU_FY2025_04
+分類：03. 中國大陸：投資方向
+來源：PDF 7；印刷頁 4
+資料性質：當時規劃／營運模式
+英文原文摘錄：
+We have experienced net revenue growth in China Mainland and believe that as we continue to expand our operations and build our brand awareness, net revenue will continue to increase in this market. We continue to invest in brand building in our China Mainland segment, and our increased penetration of new product is also expected to drive revenue growth in China Mainland. We believe China Mainland net revenue growth will drive an increase in our overall international net revenue. We plan to continue to invest in China Mainland and expect the most company-operated store openings in 2026 to be in this market. We operate lululemon branded retail locations in China Mainland in a variety of different formats including different sizes of company-operated stores, outlets, pop-ups, and other temporary locations. We also serve our guests via our WeChat store and on third-party online marketplaces.
+中文翻譯／意譯：
+公司認為擴張營運、建立品牌知名度及提高新品滲透率可帶動中國大陸營收及國際營收成長。當時計畫繼續投資，預期2026年新開直營門市數最多的市場為中國大陸。通路包含直營店、暢貨中心、快閃店及微信商店、第三方電商。
+
+---
+資料段落 ID：LULU_FY2025_05
+分類：03. 中國大陸：營運表現
+來源：PDF 35；印刷頁 32
+資料性質：歷史事實／管理層觀點
+英文原文摘錄：
+The increase in net revenue was primarily due to an increase in comparable sales, which increased 20%, or 19% on a constant dollar basis. The increase in comparable sales was primarily a result of higher e-commerce traffic, partially offset by a decrease in average order value. The increase in net revenue was also driven by a $166.9 million increase in net revenue from new or expanded company-operated stores and our other channels. We have opened 21 net new company-operated stores since 2024. Net revenue during the 53rd week of 2024 was $23.6 million, which partially offset the increase in net revenue.
+中文翻譯／意譯：
+可比銷售增加20%（固定匯率19%），主要由電商流量增加帶動，部分被平均訂單金額下降抵銷。新設或擴大直營店及其他通路貢獻1.669億美元營收增量，淨增21家直營店；2024額外一週營收2360萬美元部分抵銷成長。
+
+---
+資料段落 ID：LULU_FY2025_06
+分類：03. 中國大陸：獲利與成本
+來源：PDF 36；印刷頁 33
+資料性質：歷史事實／管理層觀點
+英文原文摘錄：
+The increase in gross margin was primarily due to lower occupancy and depreciation costs as a percentage of net revenue. The increase in selling, general and administrative expenses was primarily due to higher employee costs and marketing expenses, as well as higher variable costs.
+中文翻譯／意譯：
+毛利率增加主要來自據點占用及折舊成本占營收比例下降。銷售及管理費用增加主要由員工、行銷及變動成本增加所致。
+
+---
+資料段落 ID：LULU_FY2025_07
+分類：04. 其他國際市場
+來源：PDF 7；印刷頁 4
+資料性質：當時規劃
+英文原文摘錄：
+We have experienced net revenue growth in APAC and EMEA and intend to continue to invest in these markets to build brand awareness, including leveraging global ambassadors. Where we identify growth opportunities, we plan to open new retail locations, including new EMEA and APAC markets in which we identify growth opportunities.
+中文翻譯／意譯：
+公司計畫持續投資亞太與歐洲、中東市場以建立品牌知名度，包括使用全球品牌大使；在辨識出成長機會的地區開設零售據點。
+
+---
+資料段落 ID：LULU_FY2025_08
+分類：04. 其他國際市場：營運表現
+來源：PDF 36；印刷頁 33
+資料性質：歷史事實／管理層觀點
+英文原文摘錄：
+The increase in net revenue was primarily due to a $121.4 million increase in net revenue from new or expanded company-operated stores and our other channels, including from an increased number of locations operated by third parties under license and supply arrangements. We have opened nine net new company-operated stores since 2024. The increase in net revenue was also driven by an increase in comparable sales, which increased 9%, or 7% on a constant dollar basis. The increase in comparable sales was primarily a result of higher traffic, partially offset by lower conversion rates and a decrease in average order value. Net revenue during the 53rd week of 2024 was $21.7 million, which partially offset the increase in net revenue. The decrease in gross margin was primarily due to lower product margin and higher distribution center costs as a percentage of net revenue. The increase in selling, general and administrative expenses was primarily due to higher employee costs, as well as higher marketing expenses and variable costs.
+中文翻譯／意譯：
+新設或擴大直營門市及其他通路（含授權合作據點增加）貢獻1.214億美元營收增量，淨增9家直營店。可比銷售增9%（固定匯率7%），流量增加部分被轉換率與平均訂單金額下降抵銷。2024額外一週亦影響比較。毛利率下降源於商品毛利下降及物流中心成本占比增加；員工、行銷及變動成本推升費用。
+
+---
+資料段落 ID：LULU_FY2025_09
+分類：05. 商品與創新：復甦方案
+來源：PDF 31；印刷頁 28
+資料性質：當時規劃／已採取措施
+英文原文摘錄：
+The goal of our Product Creation pillar is to ensure we deliver the product that our guests expect from lululemon. We are leveraging our Science of Feel principles across our performance and lifestyle assortments. Work streams within this pillar include: • Increasing the frequency and breadth of new styles. In 2025 new styles included Daydrift, Be Calm, Big Cozy, and Mile Maker. We are working to reinvigorate several of our key franchises including Scuba, Dance Studio, and ABC, while also maintaining a strong pipeline of new innovations across our performance offering. • Improving our speed to market. We are executing initiatives intended to reduce our product development timelines, which we believe may support more timely introduction of new styles and innovation. In addition, we have been enhancing our chase capabilities, with the objective of enabling more responsive replenishment of select strong‑performing styles.
+中文翻譯／意譯：
+商品開發支柱旨在提供符合顧客期待的商品，以Science of Feel運用於運動及生活風格系列。提高新款頻率與廣度；2025新品包括Daydrift、Be Calm、Big Cozy、Mile Maker，並更新Scuba、Dance Studio、ABC等核心系列。縮短開發時程、加強對暢銷款快速補貨能力。
+
+---
+資料段落 ID：LULU_FY2025_10
+分類：06. 品牌與行銷：商品推廣
+來源：PDF 31；印刷頁 28
+資料性質：當時規劃
+英文原文摘錄：
+The aim of the Product Activation pillar is to ensure we are bringing our product to life for our guest in new and compelling ways across all channels. Work streams within this pillar include: • Improving the in-store experience by maximizing the impact of our assortments through individual item count reduction, improving in-store storytelling by shifting product adjacencies, and enhancing visual merchandising. • Improving the digital experience through continued enhancements to our website to elevate the guest experience and improve storytelling with the goal to increase conversion. • Continued investment in integrated marketing with a plan focused on driving awareness and excitement for product newness and innovation across our performance and lifestyle assortments. We are leveraging our ambassadors as well as carefully sourced creators, with a focus on engaging guests through social channels and community activations.
+中文翻譯／意譯：
+商品推廣支柱：減少單品數以提高商品組合成效、改善相鄰陳列與視覺行銷；改善網站體驗與商品敘事以提升轉換率；持續投資整合行銷，藉品牌大使、創作者、社群與社區活動提高新品及創新的知名度。
+
+---
+資料段落 ID：LULU_FY2025_11
+分類：07. 門市與通路：全通路
+來源：PDF 6；印刷頁 3
+資料性質：歷史事實／管理層觀點
+英文原文摘錄：
+Our capabilities differ by market and include: • Buy online pick up in store - guests can purchase our products via our website or digital app and then collect that product from a retail location; • Back-back room - our store educators can access inventory located at our other locations and have product shipped directly to a guest's address or a store; • Ship from store – we are able to fulfill e-commerce orders by accessing inventory at both our distribution centers and at our retail locations, expanding the pool of accessible inventory; • Returns processing – e-commerce guests are able to return products either online or in-store; and • One inventory pool – we are able to view and allocate the product held at our distribution centers to either our physical retail locations, or make it available to fulfill online demand. We operate a combination of physical retail locations and e-commerce services via our websites, other region-specific websites, third-party online marketplaces, and mobile apps. Our physical retail locations remain a key part of our growth strategy and we view them as a valuable tool in helping us build our brand and product line as well as enabling our omni-channel capabilities. We plan to continue to expand square footage and open new companyoperated stores to support our growth objectives.
+中文翻譯／意譯：
+全通路能力依市場而異，包括線上下單門市取貨、跨店庫存查詢與配送、門市出貨、線上或店內退貨及統一庫存池。公司透過實體據點、網站、第三方電商及App提供服務；實體門市兼具品牌建立、商品展示及全通路功能，當時計畫持續增加面積及開店。
+
+---
+資料段落 ID：LULU_FY2025_12
+分類：08. 財務與投資：資金來源
+來源：PDF 38；印刷頁 35
+資料性質：歷史事實／管理層觀點
+英文原文摘錄：
+Our primary sources of liquidity are our current balances of cash and cash equivalents, cash flows from operations, and capacity under our committed revolving credit facility, including to fund short-term working capital requirements. Our primary cash needs are capital expenditures for opening new stores and remodeling or relocating existing stores, investing in our distribution centers, investing in technology and making system enhancements, funding working capital requirements, and making other strategic capital investments. We may also use cash to repurchase shares of our common stock. Cash and cash equivalents in excess of our needs are held in interest-bearing accounts with financial institutions, as well as in money market funds and term deposits.
+中文翻譯／意譯：
+資金來源為現金、營運現金流及承諾循環信用額度。資金用途包括新店、改裝遷址、物流中心、科技及系統、營運資金與其他策略資本投資，也可能用於股票回購。
+
+---
+資料段落 ID：LULU_FY2025_13
+分類：08. 財務與投資：資本支出方向
+來源：PDF 39；印刷頁 36
+資料性質：歷史事實／管理層觀點
+英文原文摘錄：
+The decrease in cash used in investing activities was primarily due to the acquisition of the lululemon branded retail locations and operations run by a third party in Mexico in 2024. Please refer to Note 7. Acquisition included in Item 8 of Part II of this Annual Report on Form 10-K for further information. The decrease in cash used in investing activities was also due to decreased capital expenditures primarily due to a decrease in corporate and supply chain related infrastructure capital expenditures, partially offset by an increase in capital expenditures for opening, remodeling, and relocating company-operated stores, primarily in the Americas and China Mainland. The decrease in cash used in investing activities was partially offset by the settlement of net investment hedges.
+中文翻譯／意譯：
+投資活動現金流出減少主要因2024收購墨西哥業務及本年資本支出下降。總部及供應鏈基礎設施資本支出下降，但直營店開設、改裝與遷址支出增加，主要集中美洲及中國大陸。避險結算部分抵銷現金流出減少。
+
+---
+資料段落 ID：LULU_FY2025_14
+分類：09. 風險：國際擴張
+來源：PDF 14；印刷頁 11
+資料性質：風險揭露，非已發生事實
+英文原文摘錄：
+Our future growth depends in part on our expansion efforts outside of the Americas. We have limited experience with regulatory environments and market practices internationally, and we may not be able to penetrate or successfully operate in any new market. In connection with our expansion efforts, we may encounter obstacles we did not face in the Americas, including cultural and linguistic differences, differences in regulatory environments, labor practices and market practices, difficulties in keeping abreast of market, business and technical developments, and international guests' tastes and preferences. We may also encounter difficulty expanding into new international markets because of limited brand recognition leading to delayed acceptance of our technical athletic apparel by guests in these new international markets. Our failure to develop our business in new international markets or disappointing growth outside of existing markets could harm our business and results of operations.
+中文翻譯／意譯：
+未來成長部分取決於美洲以外擴張。新市場可能存在法規及市場經驗不足、文化語言、勞動與商業慣例、技術變化、顧客偏好及品牌知名度不足等障礙；擴張失敗或成長不及預期可能損害營運。
+
+---
+資料段落 ID：LULU_FY2025_15
+分類：09. 風險：競爭與仿品
+來源：PDF 13；印刷頁 10
+資料性質：風險揭露
+英文原文摘錄：
+We may fail to acknowledge or react appropriately to the entry or growth of a viable competitor or disruptive force, and could struggle to continue to innovate, differentiate, and sustain the value of our brand. Our brand presence and visibility in certain markets may encourage some guests to try or migrate to emerging competitors. In addition, because we hold limited patents and exclusive intellectual property rights in the technology, fabrics or processes underlying our products, our current and future competitors are able to manufacture and sell products with performance characteristics, fabrication techniques, and styling similar to ours. Even when these products infringe our intellectual property rights, we may not be able to identify all infringing parties, enforce our rights effectively, or obtain timely and meaningful relief. If "dupe" or imitation products proliferate, whether through traditional retail channels or social media-driven trends, and lead consumers to perceive less differentiation between our products and lower-priced alternatives, our ability to maintain our brand premium, drive net revenue growth, and sustain our profitability could be adversely affected.
+中文翻譯／意譯：
+公司可能未能及時回應新競爭者，難以持續創新及維持品牌價值。有限的專利與排他智財保護使競爭者可提供相似功能、工藝及款式；低價仿品若降低消費者感知差異化，將威脅品牌溢價、營收及獲利。
+
+---
+資料段落 ID：LULU_FY2025_16
+分類：09. 風險：庫存與預測
+來源：PDF 14；印刷頁 11
+資料性質：風險揭露
+英文原文摘錄：
+To ensure adequate inventory supply, we forecast inventory needs and place orders with our manufacturers based on estimates of future demand. Our ability to forecast demand for our products could be affected by many factors, including an increase or decrease in demand for our or our competitors' products, our failure to accurately forecast guest acceptance of new products, product introductions by competitors, unanticipated changes in market conditions (for example, because of global economic conditions such as inflation, an economic downturn, or local and international shipping delays and labor shortages), and weakening of economic conditions or consumer confidence in future economic conditions (for example, because of inflationary pressures, or because of sanctions, restrictions, and other responses related to geopolitical events). If we fail to accurately forecast guest demand, we may experience excess inventory levels or a shortage of products available for sale. Inventory levels in excess of demand may result in inventory write-downs or write-offs and the sale of excess inventory at discounted prices, which would cause our gross margin to suffer and could impair the strength and exclusivity of our brand. Conversely, if we underestimate demand, our manufacturers may not be able to deliver products to meet our requirements, and this could result in damage to our reputation and guest relationships.
+中文翻譯／意譯：
+公司依需求預測下單；新品接受度、競爭者上市、經濟及物流等會影響預測。高估需求可能造成存貨減記及折扣，侵蝕毛利與品牌獨特性；低估需求可能造成缺貨及顧客關係受損。
+
+---
+資料段落 ID：LULU_FY2025_17
+分類：09. 風險：關稅
+來源：PDF 32；印刷頁 29
+資料性質：歷史事實／管理層觀點
+英文原文摘錄：
+These changes in the tariff landscape, including the de minimis removal, had a significant adverse effect on our business and results of operations. The countries from which we source the majority of our products are now subject to higher tariffs on imports into the United States. Further, the majority of our sales to U.S. e-commerce guests are currently fulfilled from distribution centers in Canada, and historically a significant proportion of these orders qualified for the de minimis exemption. The removal of this exemption increased the cost of fulfilling those orders. The unmitigated impact of increased tariffs and the removal of the de minimis exemption resulted in a reduction to gross profit for 2025 of approximately $275 million. As part of our enterprise efficiency efforts, we continue to take actions in both the near and longer term to help mitigate the cost of increased tariffs.
+中文翻譯／意譯：
+關稅及小額免稅取消對經營有顯著負面影響；美國電商多由加拿大物流中心出貨，取消免稅提高履約成本。未經緩解的關稅及免稅取消影響使2025毛利減少約2.75億美元。公司正採短長期措施降低衝擊。
+
+---
+資料段落 ID：LULU_FY2025_18
+分類：10. 未來策略：三大支柱
+來源：PDF 31；印刷頁 28
+資料性質：當時規劃
+英文原文摘錄：
+We have experienced declining revenue trends in North America and have developed an action plan to drive improvement in this region, while maintaining revenue growth in our international businesses. Our action plan is structured around three strategic pillars: product creation, product activation, and enterprise efficiency.
+中文翻譯／意譯：
+公司因北美營收趨勢下降制定改善計畫，同時維持國際營收成長。三大支柱為商品開發、商品推廣與企業效率。
+
+---
+資料段落 ID：LULU_FY2025_19
+分類：10. 未來策略：效率
+來源：PDF 31；印刷頁 28
+資料性質：當時規劃
+英文原文摘錄：
+We continue to take actions in both the near and longer term to ensure we are operating as efficiently as possible. These actions help mitigate the cost of increased tariffs and current revenue trends in the Americas. These include enterprise-wide operating efficiency and cost-saving initiatives, selective price increases, and supply chain initiatives.
+中文翻譯／意譯：
+持續採取短長期措施提高效率，以緩解關稅增加與美洲營收趨勢影響，包含全公司效率與節約計畫、選擇性漲價及供應鏈措施。
+
+---
+資料段落 ID：LULU_FY2025_20
+分類：10. 未來展望：資本支出與庫存
+來源：PDF 40；印刷頁 37
+資料性質：2026年3月時的預測，非實績
+英文原文摘錄：
+Capital expenditures are expected to range between $725.0 million and $745.0 million in 2026. Our current commitments with respect to inventory purchases are included within our purchase obligations outlined below. The timing and cost of our inventory purchases will vary depending on a variety of factors such as revenue growth, assortment and purchasing decisions, product costs including freight and duty, and the availability of production capacity and speed. Our inventory balance as of February 1, 2026 was $1.7 billion, an increase of 18% from February 2, 2025. We expect that our inventories will increase in the mid-single digits by the end of 2026. On a unit basis, we expect inventories to slightly decrease.
+中文翻譯／意譯：
+當時預計2026資本支出7.25至7.45億美元。庫存採購時間與成本受營收、商品組合、採購、運費、關稅及產能影響。2025期末庫存17億美元，年增18%；當時預期2026期末庫存金額增中個位數、件數略降。
+
+---
+資料段落 ID：LULU_FY2025_21
+分類：資料口徑：可比銷售
+來源：PDF 37；印刷頁 34
+資料性質：指標定義
+英文原文摘錄：
+We use comparable sales to evaluate the performance of our company-operated store and e-commerce businesses from an omni-channel perspective. It allows us to monitor the performance of our business without the impact of recently opened or expanded stores. We believe investors would similarly find these metrics useful in assessing the performance of our business. The comparable sales measures we report may not be equivalent to similarly titled measures reported by other companies.
+中文翻譯／意譯：
+可比銷售用於衡量直營店及電商全通路表現，排除近期新開或擴大門市影響；與其他公司同名指標未必相同。
+
+---
+資料段落 ID：LULU_FY2025_22
+分類：資料限制：區域資本支出
+來源：PDF 77；印刷頁 74
+資料性質：揭露口徑
+英文原文摘錄：
+The CODM approves the annual budget on a segment level, and regularly assesses the performance of the Company's segments using key financial metrics, including net revenue and segmented income from operations. The Company does not report capital expenditures and assets by segment as that information is not reviewed by the CODM.
+中文翻譯／意譯：
+主要營運決策者依部門核准年度預算，以營收及部門營業利益評估表現。公司不按部門報告資本支出及資產，因主要營運決策者不審閱該資訊。不可將全球資本支出當作區域投資額。
+
+---
+【資料限制與注意事項】
+2024為53週、2025為52週；營收比較包含額外一週影響，可比銷售採調整週期（PDF 30、37）。區域部門利益不可直接當成投資報酬率；不得從歷史毛利推定新增投資邊際效益。公司未揭露區域資本支出分配比例。本文件不提供主觀配置建議。

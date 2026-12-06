@@ -1,0 +1,91 @@
+LULULEMON | CHANNEL RESOURCES
+文件編號：未指定
+分類：企業資源與能力／通路資源
+用途：跨市場成長策略及資源配置決策系統
+格式：UTF-8；英文摘要及中文意譯，非逐字原文
+擷取日期：2026-12-05
+原始附件：通路資源.pdf（3頁）
+來源清單：
+S01：數位時代（附件列示網址；發布日未確認）
+https://www.bnext.com.tw/article/74033/lululemon-book
+S02：紡織月刊（附件標示資料日期：2025-12-23；網頁發布日未確認）
+https://www.textilemonthly.com.tw/mod/news/index.php?REQUEST_ID=75d9f35204bd83598ebc3de0e835f5a5685ad3d0c63001925c11d3c15d809b02
+來源對應依附件主題推定，未重新查核網頁。
+
+---
+資料段落 ID：LULU_CHANNEL_01
+分類：實體門市與社群
+來源：S01；PDF p.1
+資料性質：第三方策略描述
+英文摘要（非原文）：
+Stores are designed as customer experience venues, with yoga sessions, exercise events and local ambassadors intended to strengthen community relationships.
+中文翻譯／意譯：
+實體門市定位為顧客體驗場域，透過瑜伽課程、運動活動及品牌大使建立社群連結；提升黏著度為策略目的，非已量化成效。
+
+---
+資料段落 ID：LULU_CHANNEL_02
+分類：數位銷售與全通路整合
+來源：S01；PDF p.1
+資料性質：第三方歷史描述
+英文摘要（非原文）：
+Digital shopping is integrated with store pickup, curbside pickup, online waiting lists and remote consultations. Direct and digital sales reportedly grew 93% in Q3 2020 versus the same quarter of the year before last, as worded in the attachment.
+中文翻譯／意譯：
+數位購物結合門市取貨（BOPIS）、車內取貨、線上等候名單及 FaceTime、Zoom 個別諮詢。附件稱2020年第三季直接與數位銷售額較前年同期成長93%；比較基期未經核實，不擅自改為年增率。
+
+---
+資料段落 ID：LULU_CHANNEL_03
+分類：居家健身通路
+來源：S01；PDF pp.1–2
+資料性質：第三方歷史描述
+英文摘要（非原文）：
+The attachment reports the acquisition of Mirror in June 2020 for approximately USD 500 million to extend customer touchpoints into home fitness.
+中文翻譯／意譯：
+附件指出2020年6月以約5億美元收購 Mirror，透過居家健身設備及課程延伸顧客接觸點。此為歷史策略，不能視為目前仍營運的服務。
+
+---
+資料段落 ID：LULU_CHANNEL_04
+分類：加盟合作與國際拓展
+來源：S02；PDF p.2
+資料性質：第三方轉述計畫
+英文摘要（非原文）：
+The December 2025 account describes planned 2026 expansion into five European markets with Arion Retail Group, alongside expansion into India with Tata CLiQ. Local retail partners are intended to reduce entry barriers.
+中文翻譯／意譯：
+2025年12月23日資料描述與 Arion Retail Group 合作，計畫於2026年進入希臘、奧地利、波蘭、匈牙利、羅馬尼亞；另與 Tata CLiQ 合作拓展印度。透過當地零售資源降低市場進入門檻，非已證實的成本節省。
+
+---
+資料段落 ID：LULU_CHANNEL_05
+分類：數位優先與商品布局
+來源：S02；PDF p.2
+資料性質：第三方轉述計畫
+英文摘要（非原文）：
+The five European markets are described as digital-first, using the official online platform, while India uses Tata CLiQ e-commerce. Planned assortments cover yoga, running, training, tennis and golf.
+中文翻譯／意譯：
+歐洲五國初期採官方電商優先，印度透過 Tata CLiQ 電商銷售，後續逐步規劃門市；預計導入瑜伽、跑步、訓練、網球及高爾夫商品。
+
+---
+資料段落 ID：LULU_CHANNEL_06
+分類：全球市場覆蓋
+來源：S02；PDF pp.2–3
+資料性質：第三方歷史描述及計畫
+英文摘要（非原文）：
+The attachment reports a presence in more than 30 markets in 2025 and lists Italy, Denmark, Türkiye, five other European markets and India in its 2026 expansion plans. Store locations and schedules were to be announced later.
+中文翻譯／意譯：
+附件稱截至2025年已在全球超過30個市場設有據點，並列出2026年預計進入義大利、丹麥、土耳其、上述五個歐洲市場及印度。門市選址、營運時程及社群活動尚待公布。
+
+---
+資料段落 ID：LULU_CHANNEL_07
+分類：通路資源競爭優勢
+來源：S01、S02；PDF pp.1–3
+資料性質：附件綜合分析
+英文摘要（非原文）：
+Physical and digital touchpoints, historical home-fitness initiatives and local retail partnerships are presented as sources of differentiation and more efficient market entry.
+中文翻譯／意譯：
+附件將實體與數位接觸點、歷史居家健身策略及當地零售合作視為差異化與海外拓展效率的來源；未提供因果驗證或實際投資報酬率。
+
+【資料限制與系統使用注意事項】
+1. 僅依附件整理，未獨立驗證外部網頁。
+2. 2023年章節含2020年歷史事件，須以事件期間為準。
+3. 93%比較基期依附件「前年同期」保留，尚未核對，不可直接視為同比。
+4. 2026年擴張為2025年資料所述計畫，不代表已落實。
+5. 全球市場數不等於門市數；歷史收購不代表現行營運。
+6. 不將質性競爭優勢轉換為量化績效。

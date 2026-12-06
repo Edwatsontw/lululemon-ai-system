@@ -1,0 +1,160 @@
+LULULEMON | 2026 Q2 FINANCIAL SUPPLEMENT
+【基本資料】
+文件名稱：2026 年第二季財務補充資料
+英文名稱：Q2 Fiscal 2026 Earnings Commentary
+來源：lululemon athletica inc. 官方財務補充資料（非獨立10-Q）
+原始文件：q2-2026-financial-supplement(1).pdf（4頁）
+相關10-Q申報日期：2026-09-03（原文稱 on, or about；本文件未另印公布日期）
+會計期間：2026-05-04 至 2026-08-02
+官方資料入口：https://corporate.lululemon.com/investors/financial-information/results-center （入口，非本PDF直接網址）
+研究主題：美洲市場復甦與中國大陸市場擴張之資源配置
+比較基準：除另註外，2026 Q2 相較2025 Q2。
+整理方式：英文原文摘錄與中文翻譯摘要；保留必要數字，不重製完整數據表。頁碼為原PDF頁碼。
+
+【01 全球營收及成長來源】
+來源：PDF P.1
+資料性質：已發生事實；含固定匯率調整
+英文原文摘錄：
+Total net revenue decreased 4%, or 5% on a constant dollar basis. Total net revenue was $2.4 billion in Q2 2026 compared to $2.5 billion in Q2 2025. Global comparable sales decreased 9%, or 10% on a constant dollar basis. The decrease in net revenue was primarily due to decreased Americas net revenue, partially offset by increased Rest of World and China Mainland net revenue.
+中文翻譯／摘要：
+全球淨營收年減4%，固定匯率年減5%，由約25億美元降至24億美元。全球可比銷售年減9%，固定匯率年減10%。營收衰退主要來自美洲市場，其他全球市場及中國大陸營收增加僅部分抵銷其影響。
+
+【02 美洲市場】
+來源：PDF P.1
+資料性質：已發生事實
+英文原文摘錄：
+Americas net revenue decreased 8% and comparable sales decreased 12%. Americas net revenue was $1.6 billion, or 67% of total net revenue, compared to $1.8 billion, or 70% of total net revenue, in Q2 2025.
+中文翻譯／摘要：
+美洲營收年減8%，可比銷售年減12%。營收約16億美元，占全球67%，去年同期約18億美元，占70%。第4頁顯示兩項成長率在固定匯率口徑下均不變。
+
+【03 中國大陸市場】
+來源：PDF P.1
+資料性質：已發生事實；含固定匯率調整
+英文原文摘錄：
+China Mainland net revenue increased 4%, or decreased 2% on a constant dollar basis. Comparable sales decreased 2%, or 8% on a constant dollar basis. China Mainland net revenue was $407.1 million, or 17% of total net revenue, compared to $392.9 million, or 16% of total net revenue, in Q2 2025.
+中文翻譯／摘要：
+中國大陸營收年增4%，固定匯率年減2%；可比銷售年減2%，固定匯率年減8%。營收4.071億美元，占全球17%，去年同期3.929億美元，占16%。名目營收成長與固定匯率衰退同時存在；匯率調整並非通膨調整，也不等於實際銷售件數變動。
+
+【04 其他全球市場】
+來源：PDF P.1
+資料性質：已發生事實；含固定匯率調整
+英文原文摘錄：
+Rest of World net revenue increased 5%, or 6% on a constant dollar basis. Comparable sales decreased 4%, or 3% on a constant dollar basis. Rest of World net revenue was $391.8 million, or 16% of total net revenue, compared to $374.1 million, or 15% of total net revenue, in Q2 2025.
+中文翻譯／摘要：
+其他全球市場營收年增5%，固定匯率年增6%；可比銷售年減4%，固定匯率年減3%。營收3.918億美元，占全球16%，去年同期3.741億美元，占15%。
+
+【05 門市布局】
+來源：PDF P.1
+資料性質：已發生事實
+英文原文摘錄：
+New company-operated stores: We opened seven new stores in the Americas, one net new store in China Mainland, and one new store in Rest of World in Q2 2026. • Total company-operated stores: At the end of Q2 2026, we had 825 total company-operated stores, compared to 784 at the end of Q2 2025.
+中文翻譯／摘要：
+本季美洲新開7家直營門市、中國大陸淨新增1家、其他全球市場新開1家。全球期末直營門市825家，去年同期784家。原文只有中國大陸使用net new；不可自行假設美洲或其他市場無閉店，也不可將期末門市年增視為單季展店。
+
+【06 全球毛利及商品成本】
+來源：PDF P.1
+資料性質：已發生事實；包含一次性退款
+英文原文摘錄：
+Gross profit was $1.5 billion, or 60.5% of net revenue, compared to $1.5 billion, or 58.5% of net revenue, in Q2 2025. Gross profit in Q2 2026 includes $134.5 million of tariff refunds(1). Gross margin increased 200 basis points compared to Q2 2025. The increase in gross margin was primarily due to a net increase in product margin of 430 basis points, comprised of: – an increase of 560 basis points related to tariff refunds(1); – a net decrease of 150 basis points primarily from higher tariffs, as well as markdowns including credit card affiliate programs, partially offset by higher pricing and lower product costs; and – a favorable impact of foreign currency exchange rates of 20 basis points.
+中文翻譯／摘要：
+全球毛利率由58.5%升至60.5%，增加200基點。商品毛利率淨增430基點：關稅退款貢獻560基點；較高關稅、折扣（含信用卡合作計畫）等造成淨減150基點，部分由提高定價與降低商品成本抵銷；匯率正面影響20基點。毛利含1.345億美元退款，不代表常態獲利改善。
+
+【07 固定成本與門市場所成本】
+來源：PDF P.1
+資料性質：已發生事實
+英文原文摘錄：
+The increase in gross margin was partially offset by a net increase in fixed costs as a percentage of net revenue of 230 basis points, driven by higher occupancy and depreciation costs.
+中文翻譯／摘要：
+固定成本占營收比例淨增230基點，主要來自場所成本及折舊成本增加，抵銷部分毛利改善。此為全球口徑。
+
+【08 營運費用、顧客體驗及品牌投入】
+來源：PDF P.2
+資料性質：已發生事實
+英文原文摘錄：
+SG&A expenses were $1.0 billion, or 41.7% of net revenue, compared to $951.7 million, or 37.7% of net revenue, in Q2 2025. The increase of 400 basis points relates to fixed cost deleverage, continued investment in guest experience including store labor hours, brand spend, and fees related to the proxy contest. These were partially offset by lower incentive compensation and ongoing initiatives to prudently manage costs across the company.
+中文翻譯／摘要：
+SG&A占營收比例由37.7%升至41.7%，增加400基點。原因包括固定成本吸收效率下降、持續投資顧客體驗（含門市員工工時）、品牌支出，以及股東委託書徵求競爭相關費用。激勵薪酬減少及持續審慎管理成本的措施部分抵銷其影響。本文件未揭露各市場分別的品牌或員工投入金額。
+
+【09 營業利益與退款影響】
+來源：PDF P.2
+資料性質：已發生事實；包含一次性退款
+英文原文摘錄：
+Operating income was $453.7 million, or 18.8% of net revenue, compared to $523.8 million, or 20.7% of net revenue, in Q2 2025. Operating income in Q2 2026 includes $134.5 million of tariff refunds(1) which increased operating margin by 560 basis points.
+中文翻譯／摘要：
+全球營業利益4.537億美元，營業利益率18.8%，去年同期5.238億美元及20.7%。本季營業利益包含1.345億美元關稅退款，使營業利益率增加560基點。
+整理者補充說明（非公司原文）：僅按揭露的基點作算術扣除，毛利率約54.9%、營業利益率約13.2%；此為近似值，並非公司另行公布的完整正常化指標。
+
+【10 其他收益、所得稅與淨利】
+來源：PDF P.2
+資料性質：已發生事實；包含一次性退款
+英文原文摘錄：
+Other income (expense), net increased $4.0 million to $13.7 million from $9.7 million in Q2 2025, primarily due to an increase in interest income driven by $4.1 million in interest associated with tariff refunds(1). Income Tax Expense • Income tax expense was $138.1 million compared to $162.6 million in Q2 2025, and the effective tax rate was 29.6% compared to 30.5% in Q2 2025. Net Income • Net income was $329.2 million, or $2.92 per diluted share, compared to $3.10 per diluted share in Q2 2025. Diluted earnings per share in Q2 2026 includes $0.86 per share related to tariff refunds and associated interest(1), net of tax.
+中文翻譯／摘要：
+其他淨收益由970萬美元增至1370萬美元，主要因關稅退款相關利息410萬美元。所得稅費用1.381億美元，有效稅率29.6%，去年同期30.5%。淨利3.292億美元，每股稀釋盈餘2.92美元，去年同期3.10美元；本季每股盈餘含退款及利息稅後影響0.86美元。
+
+【11 股票回購】
+來源：PDF P.2
+資料性質：已發生事實
+英文原文摘錄：
+Our diluted share count for the quarter was 112.9 million compared to 119.7 million in Q2 2025. • In Q2 2026, we repurchased 2.7 million of our shares for a cost of $330.0 million.
+中文翻譯／摘要：
+本季稀釋股數1.129億股，去年同期1.197億股；回購270萬股，成本3.30億美元。回購是企業資金用途之一，並非區域市場投資支出。
+
+【12 資本支出及長期投資用途】
+來源：PDF P.2
+資料性質：已發生事實；管理層對用途的說明
+英文原文摘錄：
+Capital expenditures were $149.7 million in Q2 2026 compared to $177.9 million in Q2 2025. The Q2 2026 capital expenditures primarily relate to investments that support long-term business growth, including our multi-year distribution center project, store capital for new locations, relocations, and renovations, and technology investments.
+中文翻譯／摘要：
+本季全球資本支出1.497億美元，去年同期1.779億美元。主要用途為支持長期業務成長的多年期配送中心專案、新設門市、門市遷移及翻修、科技投資。文件未揭露區域支出金額或下降的完整原因。
+
+【13 現金、融資及庫存】
+來源：PDF P.2
+資料性質：期末已發生事實
+英文原文摘錄：
+Cash and cash equivalents were $1.4 billion at the end of Q2 2026 and the available capacity under our committed revolving credit facility was $593.7 million. • Inventories decreased 1% to $1.7 billion at the end of Q2 2026 compared to the end of Q2 2025. On a unit basis, inventories decreased 7%.
+中文翻譯／摘要：
+期末現金及約當現金約14億美元，承諾循環信貸可用額度5.937億美元。庫存金額約17億美元，年減1%；商品件數年減7%。庫存金額與件數為不同口徑，不自行推測差異原因。信貸可用額度不等於可自由配置的新增市場投資預算。
+
+【14 IEEPA關稅退款會計處理】
+來源：PDF P.2
+資料性質：已收到退款；財報註腳
+英文原文摘錄：
+During the second quarter of 2026, the Company received International Emergency Economic Powers Act ("IEEPA") tariff refunds of $134.5 million plus associated interest of $4.1 million. These amounts were recognized as a reduction of cost of goods sold and an increase to other income, respectively, and increased diluted earnings per share by $0.86.
+中文翻譯／摘要：
+第二季公司收到依國際緊急經濟權力法（IEEPA）徵收之關稅退款1.345億美元及相關利息410萬美元，分別認列為銷貨成本減少及其他收益增加，使每股稀釋盈餘增加0.86美元。退款與利息分屬不同損益項目；不可重複扣除退款，也不可將其視為持續性營收或例行利潤。
+
+【15 前瞻性聲明及風險】
+來源：PDF P.3
+資料性質：管理層揭露的潛在風險，非已發生事實
+英文原文摘錄：
+This supplemental disclosure includes estimates, projections, statements relating to our business plans, objectives, and expected operating results that are "forward-looking statements" within the meaning of the Private Securities Litigation Reform Act of 1995, Section 27A of the Securities Act of 1933 and Section 21E of the Securities Exchange Act of 1934. In many cases, you can identify forward-looking statements by terms such as "may," "will," "should," "expects," "plans," "anticipates," "outlook," "believes," "intends," "estimates," "predicts," "potential" or the negative of these terms or other comparable terminology. These forward-looking statements also include our guidance and outlook statements. These statements are based on management's current expectations but they involve a number of risks and uncertainties. Actual results and the timing of events could differ materially from those anticipated in the forward-looking statements as a result of risks and uncertainties, which include, without limitation: our ability to maintain our brand value and reputation; our highly competitive market and increasing competition; our ability to anticipate consumer preferences and successfully develop and introduce new, innovative and differentiated products; the acceptability of our products to guests; increasing costs and decreasing selling prices; our ability to accurately forecast guest demand for our products; our ability to expand in light of our limited operating experience and limited brand recognition in new international markets and new product categories; our ability to attract, manage, and retain highly qualified individuals; our ability to manage our growth and the increased complexity of our business effectively; changes in consumer shopping preferences and shifts in distribution channels; our leasing of retail and distribution space; seasonality; changes to U.S. tariff and customs policy, including the elimination of the de minimis exemption; macroeconomic volatility, inflationary pressures, and shifts in consumer sentiment; global political and economic instability, including geopolitical conflicts and political polarization; trade restrictions, tariffs, and customs changes; our ability to comply with trade and other regulations; changes in tax laws, transfer pricing, or unanticipated tax liabilities; fluctuations in foreign currency exchange rates; global or regional public health crises; disruptions of our supply chain; our reliance on a relatively small number of vendors to supply and manufacture a significant portion of our products; suppliers or manufacturers not complying with our Vendor Code of Ethics or applicable laws; fluctuating costs of raw materials and the cost of producing our products; our ability to deliver our products to the market and to meet guest expectations if we have problems with our distribution system; our ability to safeguard against security breaches with respect to our technology systems; our compliance with privacy and data protection laws; any material disruption of our technology systems; our ability to have technology-based systems for our e-commerce business function effectively; imitation by our competitors; our ability to protect our intellectual property rights; conflicting trademarks and patents and the prevention of sale of certain products; actions by stockholders, activists, or consumers; our exposure to various types of litigation; climate change and related pressures; heightened scrutiny and legal risks from competing pressures regarding ESG; and other risks and uncertainties set out in filings made from time to time with the United States Securities and Exchange Commission and available at www.sec.gov, including, without limitation, our most recent reports on Form 10-K and Form 10-Q. You are urged to consider these factors carefully in evaluating the forward-looking statements contained herein and are cautioned not to place undue reliance on such forward-looking statements, which are qualified in their entirety by these cautionary statements. The forward-looking statements made herein speak only as of the date of this disclosure and we undertake no obligation to publicly update such forward-looking statements to reflect subsequent events or circumstances, except as may be required by law.
+中文翻譯／摘要：
+前瞻性聲明基於揭露當時的管理層預期，實際結果可能重大不同。風險涵蓋品牌價值與聲譽、競爭加劇、消費者偏好、差異化新品、商品接受度、成本上升與售價下降、需求預測、新市場與新品類的經驗及品牌知名度不足、人才留任、成長管理、通路轉移、租賃及季節性。外部風險包含美國關稅及海關政策（小額進口免稅取消）、總體經濟波動、通膨、消費信心、地緣政治衝突及政治兩極化、貿易限制、稅制及移轉訂價、匯率及公共衛生危機。營運風險包括供應鏈中斷、供應商集中與合規、原料及生產成本、配送、資安、隱私、電商科技系統。其他風險包括競爭者仿冒、智慧財產、股東或行動主義者或消費者行動、訴訟、氣候及ESG。此為潛在風險清單，不表示每項均已發生；公司除法律要求外不承諾更新前瞻聲明。
+
+【16 固定匯率調整與市場比較】
+來源：PDF P.4
+資料性質：未經審計的Non-GAAP調節表；英文為選取表格欄名與文字轉述
+英文表格轉述（非逐字引文）：
+Net Revenue / Comparable Sales / Change / Foreign exchange / Change in constant dollars. Selected table interpretation: Americas revenue and comparable sales declined on both reported and constant dollar bases. China Mainland reported revenue rose, while constant dollar revenue declined; comparable sales declined on both bases.
+中文翻譯／摘要：
+第4頁顯示美國營收年減8%（固定匯率同為-8%）；加拿大年減11%（固定匯率-9%）。美洲營收及可比銷售分別年減8%、12%，固定匯率不變。中國大陸名目營收+4%、固定匯率-2%；可比銷售-2%、固定匯率-8%。其他全球市場營收+5%、固定匯率+6%；可比銷售-4%、固定匯率-3%。全球營收-4%、固定匯率-5%；可比銷售-9%、固定匯率-10%。Foreign exchange欄係由名目成長調整至固定匯率的差額，負調整值不應被誤認為匯率對名目營收的負面貢獻。Total international是公司另列的市場口徑，不能當作中國大陸單獨數據。
+
+【17 可比銷售定義】
+來源：PDF P.4
+資料性質：財務指標定義
+英文原文摘錄：
+Comparable sales includes comparable company-operated store and e-commerce net revenue. Comparable company-operated stores have been open for at least 12 full fiscal months, or open for at least 12 full fiscal months after being significantly expanded. Comparable company-operated stores exclude stores which have been temporarily relocated for renovations or have been temporarily closed.
+中文翻譯／摘要：
+可比銷售包含符合條件的直營門市及電子商務淨營收。門市須營運至少12個完整會計月，或重大擴建後營運至少12個完整會計月；因翻修暫時遷移或暫停營運的門市排除。可比銷售並非單指實體同店銷售，也不是全部營收。
+
+【資料限制與AI使用注意事項】
+1. 本文件與2026 Q2 Form 10-Q屬同公司同季度揭露，不可當作兩份獨立事件證據。詳細區域獲利、來客數、轉換率、復甦策略及投資支出原因應回查正式10-Q。
+2. 退款及利息屬特定事件收益，勿作為常態獲利能力。披露的560基點是四捨五入值；扣除後的比率僅供算術比較，並非公司另行公布之完整調整結果。
+3. 固定匯率成長與名目成長為不同口徑；固定匯率並非通膨調整後的實質成長。可比銷售也不等於銷售件數。
+4. 全球資本支出、SG&A、毛利、現金、庫存及營業利益不可直接套用到個別市場；門市數量、營收占比及信貸額度不能替代真實區域投資預算或新增投資報酬率。
+5. 新開門市、淨新增門市及期末門市年增須分開。本文件未揭露逐區完整開閉店明細。
+6. 股份回購與市場投資不同；股東委託書徵求競爭費用與一般品牌投入不同；無分項數字時不可自行估算。
+7. 本文件未提供詳細美洲復甦計畫、區域投資預算或具體未來業績指引；不從風險清單推導已發生事實。
+8. 金額及比率依原文件四捨五入口徑。純數據CSV應以原表及正式財報核對為準。
+9. 僅使用本次上傳PDF；中文為翻譯摘要，不是全本逐字翻譯；第4頁選取數據轉述而未重製完整表格；不提供主觀投資比例或策略排序。

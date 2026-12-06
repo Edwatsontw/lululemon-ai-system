@@ -1,0 +1,68 @@
+LULULEMON | PRODUCT INNOVATION CAPABILITIES
+文件編號：未指定（獨立來源文件）
+分類：產品創新與核心競爭能力
+用途：跨市場成長策略及資源配置決策系統
+格式：UTF-8；英文摘要及中文意譯，非逐字原文
+擷取日期：2026-12-05
+來源清單：
+S_INNOV_01：產品創新能力.pdf（使用者提供，3頁）
+發布日期：未確認
+附件列示來源網址：https://www.thenewslens.com/article/260328
+來源狀態：本次依附件整理，未獨立查核原始網頁。
+
+---
+資料段落 ID：LULU_INNOV_01
+分類：原材料研發
+來源：S_INNOV_01；PDF第1頁
+資料性質：第三方描述
+英文摘要（非原文）：
+Lululemon develops materials around wearer experience, combining tactile science with performance and durability. Nulu took nearly four years to develop; ShowZero took five years and addresses visible sweat without chemical treatment to impart its special function.
+中文翻譯／意譯：
+附件指出品牌主動投入材料與人體觸感科學研發。Nulu 以柔軟輕盈及裸感為目標，研發近四年；ShowZero 針對高溫潮濕環境下的汗漬問題，研發五年，且不以化學處理賦予特殊功能。
+
+---
+資料段落 ID：LULU_INNOV_02
+分類：長期研發與產品測試
+來源：S_INNOV_01；PDF第1頁
+資料性質：第三方描述及量化資訊
+英文摘要（非原文）：
+Material development may require around 70–80 or more iterations. Environmental chambers and thermal imaging are used to assess wear performance, while more than 50 wear testers assess abrasion resistance, wash durability and functionality.
+中文翻譯／意譯：
+單一材料結構可能需要七、八十次以上的反覆嘗試；環境實驗室模擬溫濕度，並使用熱成像觀察穿著狀態。超過50位測試人員參與耐磨、耐洗及機能測試。
+
+---
+資料段落 ID：LULU_INNOV_03
+分類：永續材料與生物科技
+來源：S_INNOV_01；PDF第1–2頁
+資料性質：第三方描述及企業目標轉述
+英文摘要（非原文）：
+Partnerships with Samsara Eco, ZymoChem and Genomatica focus on enzymatic recycling, plant-derived materials and bio-based nylon, respectively. The document reports a limited Packable Anorak made using enzymatically recycled polyester and a target of 100% preferred materials by 2030.
+中文翻譯／意譯：
+Samsara Eco 著重以酵素分解並回收聚酯與尼龍；ZymoChem 開發植物來源材料；Genomatica（Geno）開發植物基尼龍原料。附件稱已推出使用酵素回收聚酯的限量 Packable Anorak，並提出2030年達到100%永續優選材料的目標；該目標不等於實際達成率。
+
+---
+資料段落 ID：LULU_INNOV_04
+分類：供應商技術合作
+來源：S_INNOV_01；PDF第2頁
+資料性質：第三方描述
+英文摘要（非原文）：
+Collaboration with Taiwanese textile and chemical-fiber suppliers helps convert innovative inputs into polymers, yarns and fabrics. Knowledge sharing, investment and joint development support commercialization and manufacturing capabilities.
+中文翻譯／意譯：
+與台灣紡織及化纖企業合作，將創新原料轉化為聚合物、紗線與紡織品；透過專業知識共享、新創投資及共同開發材料、設備與製程，支持商業化與長期合作。
+
+---
+資料段落 ID：LULU_INNOV_05
+分類：核心競爭優勢
+來源：S_INNOV_01；PDF第2–3頁
+資料性質：附件綜合分析
+英文摘要（非原文）：
+The document links proprietary material development to differentiation, testing to quality and reliability, sustainable-material partnerships to future technology access, and supplier collaboration to development and manufacturing capabilities.
+中文翻譯／意譯：
+附件將原材料研發連結至產品差異化、測試能力連結至品質與可靠性、永續材料投資連結至未來技術布局，並將供應鏈協作連結至材料開發與製造能力。這些是附件的策略分析，非經量化驗證的因果效果。
+
+【資料限制與系統使用注意事項】
+1. 附件為第三方整理資料，原始網頁及企業揭露未獨立查核。
+2. 研發時間、測試次數與人數均保留原文近似值或下限語意，不視為全公司統計。
+3. 2030年100%優選材料屬目標，非已完成成果；優選材料的定義與分母未在附件說明。
+4. 未提供研發費用、投資金額、測試樣本設計或產品創新對營收的量化效果，不自行推估。
+5. CSV中同一目標的年份以 Target_Year 欄位呈現；第2頁重複提及的測試人數不另計。
