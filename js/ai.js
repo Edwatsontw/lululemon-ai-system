@@ -30,9 +30,9 @@ window.AIClient = (() => {
     return e;
   }
 
-  async function stream({ apiKey, model, system, parts, search, temperature, signal, onText, onThought, demoStep }) {
+  async function stream({ apiKey, model, system, parts, search, temperature, signal, onText, onThought, demoStep, demoText }) {
     const k = apiKey.trim().toLowerCase();
-    if (k === 'demo') return demoStream({ demoStep, onText, signal });
+    if (k === 'demo') return demoStream({ demoStep, demoText, onText, signal });
     // 測試自動切換用的假金鑰
     if (k.startsWith('demo-quota')) { await sleep(300); throw apiError(429, 'Quota exceeded for metric: GenerateRequestsPerDayPerProjectPerModel-FreeTier（示範）'); }
     if (k.startsWith('demo-bad')) { await sleep(300); throw apiError(400, 'API key not valid（示範）'); }
@@ -135,8 +135,8 @@ window.AIClient = (() => {
   }
 
   /* ---------------- 示範模式 ---------------- */
-  async function demoStream({ demoStep, onText, signal }) {
-    const full = (DEMO[demoStep] || DEMO.s3).replace(/%%%/g, '```');
+  async function demoStream({ demoStep, demoText, onText, signal }) {
+    const full = (demoText || DEMO[demoStep] || DEMO.s3).replace(/%%%/g, '```');
     for (let i = 0; i < full.length; i += 8) {
       if (signal && signal.aborted) throw new DOMException('Aborted', 'AbortError');
       onText(full.slice(0, i + 8));
@@ -232,6 +232,23 @@ Lululemon 正面臨「核心市場失速、海外市場放緩」的雙重壓力�
 %%%json
 {"recommendation":{"option":"C","label":"Selective Balanced Growth 選擇性平衡成長","summary":"在多數情境下最穩健，兼顧美洲修復與中國成長"},
  "allocation":{"americas":{"store":10,"product":20,"brand":12,"channel":13},"china":{"store":15,"product":10,"brand":10,"channel":10}}}
+%%%`,
+    s6: NOTE + `## 一、關鍵數字查核（節錄）
+| 數字內容 | 步驟 | 分析中 | 資料中 | 出處 | 結果 |
+|---|---|---|---|---|---|
+| 美洲營收年增率 | Step 5 | -8% | -8% | 2026 Q2 財務補充資料（示範） | 一致 |
+| 中國可比銷售 | Step 1 | -2% | 資料未提供 | — | 找不到出處 |
+
+## 二、成本與資源可行性
+示範內容：最終配置在公司資本支出範圍內，但缺少各市場分開的投資金額，無法精確換算。
+
+## 六、總結判定
+**大致合理但需修正**：Step 5 應補充中國可比銷售數字的出處。
+
+%%%json
+{"verdict":"大致合理但需修正","summary":"決策方向與資料大致一致，但有一個數字找不到出處（示範）",
+ "checks":[{"item":"美洲營收年增率","step":"Step 5","claimed":"-8%","source_value":"-8%","source":"2026 Q2 財務補充資料（示範）","result":"一致"},{"item":"中國可比銷售","step":"Step 1","claimed":"-2%","source_value":"資料未提供","source":"—","result":"找不到出處"},{"item":"中國營收年增率","step":"Step 5","claimed":"+6%","source_value":"+4%","source":"2026 Q2 財務補充資料（示範）","result":"不一致"}],
+ "fixes":[{"step":"Step 5","issue":"中國營收年增率寫成 +6%，資料為 +4%","suggestion":"改成 +4% 並檢查相關推論"}]}
 %%%`
   };
 
